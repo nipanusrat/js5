@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+
+
+input{
+    margin-top: 100px;
+    width: 300px;
+    padding: 15px 15px;
+    border: 2px solid tan;
+    background: transparent;
+    cursor: pointer;
+
+    
+}
+
+h3{
+    font-size: 50px;
+}
+
+button{
+    margin-top: 100px;
+    margin-left: 50px;
+    padding: 10px 15px;
+    background: tan;
+    color: black;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 2px solid blueviolet; 
+}
